@@ -7,7 +7,3 @@ You can either download ODK Collect on the [Google Play Store](https://play.goog
 ## OpenMapKit
 
 [Download OpenMapKit v0.9](http://openmapkit.org/downloads/OpenMapKit/OpenMapKit_v0.9.apk)
-
-## Learn More
-
-To learn how to use OpenMapKit, please refer to the [Workflow Wiki](https://github.com/AmericanRedCross/OpenMapKit/wiki/Workflow).
