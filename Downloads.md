@@ -2,7 +2,7 @@ You can browse to this wiki on your phone and download these APKs directly. Simp
 
 ## ODK Collect
 
-You can either download ODK Collect on the [Google Play Store](https://play.google.com/store/apps/details?id=org.odk.collect.android) or [directly download the APK](http://openmapkit.org/downloads/ODKCollect/ODKCollectOSM_v0.3.apk).
+You can either download ODK Collect on the [Google Play Store](https://play.google.com/store/apps/details?id=org.odk.collect.android) or directly download the [APK](http://openmapkit.org/downloads/ODKCollect/ODKCollectOSM_v0.3.apk).
 
 ## OpenMapKit
 
