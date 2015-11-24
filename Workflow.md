@@ -20,11 +20,20 @@
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143725/e08011e8-e295-11e4-8df4-53db84657b5c.png | height = 600px]]
 
+Go to **settings** and adjust the Server URL as per the below image
+
 [[ https://cloud.githubusercontent.com/assets/506078/7143730/e0955940-e295-11e4-8152-f5128f0374f1.png  | height = 600px]]
+
+Enter the name of your Ona account after ```http://ona.io/```
+E.g. ```http://ona.io/robertbanick```
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143729/e08654d6-e295-11e4-9bca-abbb9f074a80.png | height = 600px]]
 
+Now enter your username and password
+
 # Download forms from ODK Form Server
+
+Go to **Get Blank Form** to download your completed forms from the OMK Form Server.
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143731/e0964bde-e295-11e4-850b-b41c01306b51.png | height = 600px]]
 
@@ -34,16 +43,23 @@
 
 # Copy OSM Data to OMK App Directory
 
+We need to download the map background file that goes along with the server. Plug your android phone into a computer with the map file.
+
 [[ https://cloud.githubusercontent.com/assets/506078/7143552/1cf3858e-e295-11e4-8c13-66cd77653a1e.png ]]
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143550/1ccd2682-e295-11e4-8fc7-07327a62a3c1.png ]]
 
+Put the .mbtiles file under the *openmapkit/mbtiles* folder. Now when you boot up OpenMapKit the map should load when your GPS locates you in the map's area.
 
 # Configure OSM Data in OMK App
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143739/e0b5c284-e295-11e4-894e-72a68e4d7373.png | height=600px]]
 
+This option selects the actual OSM data (not the map) that you'll be editing
+
 [[ https://cloud.githubusercontent.com/assets/506078/7143740/e0c38054-e295-11e4-83c7-84211150720e.png | height=600px]]
+
+This option selects the OSM background map you'll be using. Note that it defaults to the Online Humanitarian style unless you specify otherwise. This is useful when you have a strong data connection but won't work when you don't.
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143741/e0c3eb20-e295-11e4-8ae2-4b9e8dd615df.png | height=600px]]
 
@@ -73,6 +89,8 @@
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143811/41619680-e296-11e4-94c7-6e6abbd6f1a9.png | height=600px ]]
 
+You can click on any feature on your map to edit it.
+
 [[ https://cloud.githubusercontent.com/assets/506078/7143813/41672dac-e296-11e4-943c-a46cff5ec395.png | height=600px ]]
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143814/4167b812-e296-11e4-9301-52f662c61f94.png | height=600px ]]
@@ -89,29 +107,34 @@
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143825/418fd0d6-e296-11e4-9e9e-1e9c4af0ac77.png | height=600px ]]
 
+Click on **Send Finalized Form(s)** to get to the upload dialogue.
+
 # Upload Form Data in ODK Collect App
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143826/41946380-e296-11e4-9a4f-0c4ef0ed2e1e.png | height=600px ]]
 
+Select all the forms you want or click **Toggle All**. When you're read click **Send Selected** to upload your completed data to the server.
+
 # View Form Data on ODK Collect Server
+*Not possible in new Ona version*
 
-[[ https://cloud.githubusercontent.com/assets/506078/7143554/1cf91ddc-e295-11e4-942f-a93bca246078.png ]]
+[[ https://cloud.githubusercontent.com/assets/1583376/11027822/081f2a28-86e1-11e5-8e1c-dbf0bfa9e1bc.png ]]
 
-[[ https://cloud.githubusercontent.com/assets/506078/7143556/1cfcee76-e295-11e4-8283-c379aefc8b6d.png ]]
-
-[[ https://cloud.githubusercontent.com/assets/506078/7143551/1cccf11c-e295-11e4-9705-4645160deecc.png ]]
-
-[[ https://cloud.githubusercontent.com/assets/506078/7143548/1ccc1ce2-e295-11e4-93f7-77ddab11ead4.png ]]
-
-[[ https://cloud.githubusercontent.com/assets/506078/7143547/1ccb0190-e295-11e4-80ed-307093666fd2.png ]]
+[[ https://cloud.githubusercontent.com/assets/1583376/11027823/088ddacc-86e1-11e5-8aec-95f6e13532ff.png ]]
 
 # Download Form OSM Data
 
-[[ https://cloud.githubusercontent.com/assets/506078/7143546/1cc9a7d2-e295-11e4-9885-95314ce2c4f0.png ]]
+[[ https://cloud.githubusercontent.com/assets/1583376/11027649/8595c176-86df-11e5-9f92-cb7e01b05697.png ]]
 
-[[ https://cloud.githubusercontent.com/assets/506078/7143542/1c69f2a6-e295-11e4-9703-e07553d2989e.png ]]
+Data will download as a collection of .osm files that you will need to manually merge.
 
 # Validate/Verify OSM Data in JOSM
+
+[[ https://cloud.githubusercontent.com/assets/1583376/11027634/8515fd6a-86df-11e5-915b-e92d024d0574.png ]]
+In older versions of JOSM you can merge all the .osm files together with the merge command
+
+[[ https://cloud.githubusercontent.com/assets/1583376/11113707/0d7122e8-8947-11e5-906b-cc7db9193ca3.png ]]
+In newer versions you will need to merge these files one-by-one
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143557/1d0137c4-e295-11e4-8afb-36f1adf6f80d.png ]]
 
