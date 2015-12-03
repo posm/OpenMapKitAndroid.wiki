@@ -1,4 +1,4 @@
-**note: Open Map Kit is now out of Alpha Release**
+**note: OpenMapKit is now out of Alpha Release**
 
 You can browse to this wiki on your phone and download these APKs directly. Simply find the APK in your file browser, and select it on your phone.
 
