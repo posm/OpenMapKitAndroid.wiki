@@ -145,3 +145,7 @@ You can export OSM XML by clicking on the **Export Button** in Overpass Turbo an
 You can save your queries by clicking the **Save Button**, but this only stores them in your browser's local storage. We recommend either saving the query yourself somewhere or selecting the **Share Button** and keeping the permalink generated. This permalink will provide a reference to the query you made.
 
 ![Permalink](https://cloud.githubusercontent.com/assets/556367/6449521/17246f64-c0d6-11e4-8f43-940b1f31827a.png)
+
+## Load onto Device
+
+Re-name your export OSM XML with a descriptive name and add a .osm extension to your file. Now transfer it into your device and put your file inside the osm folder of your openmapkit folder. Your OSM XML Layer should now appear as one of the choices in your menu.
