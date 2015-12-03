@@ -149,3 +149,5 @@ You can save your queries by clicking the **Save Button**, but this only stores 
 ## Load onto Device
 
 Re-name your export OSM XML with a descriptive name and add a .osm extension to your file. Now transfer it into your device and put your file inside the osm folder of your openmapkit folder. Your OSM XML Layer should now appear as one of the choices in your menu.
+
+tip: you might now be able to see your vectors unless you are zoomed in far enough.
