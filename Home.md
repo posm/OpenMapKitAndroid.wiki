@@ -3,7 +3,7 @@ Welcome to the OpenMapKit wiki!
 Take a look at [OpenDataKit Forms for OpenMapKit](https://github.com/AmericanRedCross/OpenMapKit/wiki/OpenDataKit-Forms-for-OpenMapKit) for an overview of how ODK forms work with OpenMapKit.
 
 To use OpenMapKit, you will need to do the following:
-* Install the [latest release](https://github.com/AmericanRedCross/OpenMapKit/wiki/Downloads) of **ODK Collect and OpenMapKit** on your mobile device.
+* Install the [latest release](https://github.com/AmericanRedCross/OpenMapKitAndroid/wiki/Downloads) of **ODK Collect and OpenMapKit** on your mobile device.
 * Get a set of basemap tiles in mbtiles format and transfer it to your device (see [Creating Your Own MBTiles Basemap File](Creating Your Own MBTiles Basemap File))
 * Get an extract of OpenStreetMap data for your AOI and transfer it to your device (see [OSM Data from the Overpass API](OSM Data from the Overpass API) or get a sample sets of data [here] (Sample OSM XML Data))
 * Get setup on [Ona](https://stage.ona.io/)
