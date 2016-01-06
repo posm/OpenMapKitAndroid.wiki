@@ -6,5 +6,5 @@ You can either download ODK Collect on the [Google Play Store](https://play.goog
 
 ## OpenMapKit
 
-[Download OpenMapKit v0.14](http://spatialserver.spatialdev.com/omk/apk/OpenMapKit_v0.14.apk)
+[Download OpenMapKit v0.13](http://spatialserver.spatialdev.com/omk/apk/OpenMapKit_v0.13.apk)
 
