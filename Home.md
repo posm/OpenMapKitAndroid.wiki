@@ -1,6 +1,6 @@
 Welcome to the OpenMapKit wiki!
 
-Take a look at [OpenDataKit Forms for OpenMapKit](https://github.com/AmericanRedCross/OpenMapKitAndroid/wiki/OpenDataKit-Forms-for-OpenMapKit) for an overview of how ODK forms work with OpenMapKit.
+OpenMapKit works with OpenDataKit. Take a look at [OpenDataKit Forms for OpenMapKit](https://github.com/AmericanRedCross/OpenMapKitAndroid/wiki/OpenDataKit-Forms-for-OpenMapKit) for an overview of how they work together.
 
 To use OpenMapKit, you will need to do the following:
 * Install the [latest release](https://github.com/AmericanRedCross/OpenMapKitAndroid/releases) of **ODK Collect and OpenMapKit** on your mobile device.
