@@ -24,7 +24,7 @@ __list name__ has two functions.
 
 2. It defines the set of tag values selectable for a given OSM tag. _(optional)_
 
-In the survey sheet, our `osm_building` question had a type parameter of `building_tabs`. In the osm sheet, we have several rows with the _list name_ of `building_tabs`. This is the set of OSM tags the user will answer in OpenMapKit.
+In the survey sheet, our `osm_building` question had a type parameter of `building_tags`. In the osm sheet, we have several rows with the _list name_ of `building_tags`. This is the set of OSM tags the user will answer in OpenMapKit.
 
 The set of OSM tags has a _list name_ suffix of `_tags`. The values in the __name__ column are the tag keys that are recognized in OSM. The values in the __label__ column are the labels that will be presented to the user when entering values for the given OSM tag.
 
