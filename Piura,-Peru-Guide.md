@@ -16,6 +16,24 @@
 
 -On your Android Mobile device open OpenDataKit collector, put in your Ona credentials and download the forms from Ona.
 
+### Configure Form Server in ODK Collect App
+
+[[ https://cloud.githubusercontent.com/assets/506078/7143725/e08011e8-e295-11e4-8df4-53db84657b5c.png | height = 600px]]
+
+Go to **settings** and adjust the Server URL as per the below image
+
+[[ https://cloud.githubusercontent.com/assets/506078/7143730/e0955940-e295-11e4-8152-f5128f0374f1.png  | height = 600px]]
+
+Enter the name of your Ona account after ```http://ona.io/```
+E.g. ```http://ona.io/robertbanick```
+
+[[ https://cloud.githubusercontent.com/assets/506078/7143729/e08654d6-e295-11e4-9bca-abbb9f074a80.png | height = 600px]]
+
+Now enter your username and password
+
+# Download forms from ODK Form Server
+
+Go to **Get Blank Form** to download your completed forms from the OMK Form Server.
 
 ## Workflow
 
