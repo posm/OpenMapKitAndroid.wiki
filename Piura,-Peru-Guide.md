@@ -31,9 +31,9 @@ E.g. ```http://ona.io/robertbanick```
 
 Now enter your username and password
 
-# Download forms from ODK Form Server
+### Download forms from Ona
 
-Go to **Get Blank Form** to download your completed forms from the OMK Form Server.
+On the main ODK Collect menu go to **Get Blank Form** to download your completed forms from the OMK Form Server.
 
 ## Workflow
 
