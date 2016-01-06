@@ -14,13 +14,13 @@
 
 -Your [Ona](ona.io) credentials will be distributed to you. The forms have already been created and uploaded to the Ona accounts. If you would like to learn how to create your own forms, click [here](https://github.com/AmericanRedCross/OpenMapKitAndroid/wiki/OpenDataKit-Forms-for-OpenMapKit).
 
--On your Android Mobile device open OpenDataKit collector, put in your Ona credentials and download the forms from Ona.
+-On your Android Mobile device open OpenDataKit Collector, put in your Ona credentials and download the forms from Ona.
 
 ### Configure Form Server in ODK Collect App
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143725/e08011e8-e295-11e4-8df4-53db84657b5c.png | height = 600px]]
 
-Go to **settings** and adjust the Server URL as per the below image
+Go to **settings**, then click on **Configure platform settings** and adjust the Server URL as per the below image
 
 [[ https://cloud.githubusercontent.com/assets/506078/7143730/e0955940-e295-11e4-8152-f5128f0374f1.png  | height = 600px]]
 
