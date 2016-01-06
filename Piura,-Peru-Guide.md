@@ -8,11 +8,14 @@
 
 -Copy OpenStreetMap data onto phone. If you would like to learn how this was done click [here](https://github.com/americanredcross/openmapkitandroid/wiki/OSM%20Data%20from%20the%20Overpass%20API). To see the Overpass query used, click [here](https://gist.github.com/d3netxer/9873d33c28ec10739384).
 
+[img](https://cloud.githubusercontent.com/assets/2665840/12153118/2aa392c8-b486-11e5-8a06-4d788b01ffcb.png)
+
 -Copy Satellite Imagery and OSM tiles to your phone as basemaps. If you would like to learn how to create your own tiles click [here](https://github.com/AmericanRedCross/OpenMapKitAndroid/wiki/Creating-Your-Own-MBTiles-Basemap-File). To see the bounding box used for Piura, click [here](https://gist.github.com/d3netxer/6d89c8db6e597a040ac4).
 
--Log into [Ona](ona.io) and upload the forms
+-Your [Ona](ona.io) credentials will be distributed to you. The forms have already been created and uploaded to the Ona accounts. If you would like to learn how to create your own forms, click [here](https://github.com/AmericanRedCross/OpenMapKitAndroid/wiki/OpenDataKit-Forms-for-OpenMapKit).
 
 -On your Android Mobile device open OpenDataKit collector, put in your Ona credentials and download the forms from Ona.
+
 
 ## Workflow
 
