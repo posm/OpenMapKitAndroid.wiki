@@ -1,16 +1,10 @@
-The primary feature to the forms in OpenDataKit that we have added is the addition of the `osm` question type. Rather than including a geographic point or shape directly in the data of a form, we instead have an `osm` question that refers to an OSM file that gets created in OpenMapKit.
-
-This is particularly important for two reasons:
-
-1. A survey about a specific, identifiable feature on a map is far more useful than a GPS point. There is no ambiguity about the __place__ you are surveying.
-
-2. Surveys can directly enrich OpenStreetMap by systematically adding tags to OSM features. You can create easily accessible public tag information in OpenStreetMap in addition to your private, domain specific ODK survey data.
+OpenMapKit uses [XLSforms](http://xlsform.org/) with the addition of the `osm` question type. This allows you to collect OSM data in OpenMapKit using ODK Collect. In addition, you can easily create accessible public tag information in OpenStreetMap in addition to your private, domain specific ODK survey data.
 
 You can use all of the form functionality currently available in OpenDataKit, but now you can also add `osm` questions. An OSM question is a new "media type", which means that it functions in the survey in the same manor as a photo or video. When an `osm` question is specified in a survey, ODK Collect opens OpenMapKit, providing parameters for the tags to be entered for an OSM feature that you will select.
 
 ## Basic OpenMapKit Example Form
 
-If you download this [Basic OpenMapKit Example](http://openmapkit.org/downloads/XLSForms/example_basic.xlsx) form, you can see a simple OSM question. This question is named `osm_building`. In the type column, it is defined to be `osm`. It also has a parameter of `building_tags`.
+If you download this [Basic OpenMapKit Building form Example](https://docs.google.com/spreadsheets/d/11H4-mGYTS61GLjSbVoTbmhoI5DjlF5fcBwNwQcvd2Go/edit?usp=sharing) form, you can see a simple OSM question. This question is named `osm_building`. In the type column, it is defined to be `osm`. It also has a parameter of `building_tags`.
 
 ![osm question](https://cloud.githubusercontent.com/assets/556367/7404927/8fcfdbaa-ee9f-11e4-98a8-58b5a74e5433.png)
 
