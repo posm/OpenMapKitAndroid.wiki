@@ -59,6 +59,10 @@ Repeat this process for each object you collect of modify in the field.
 
 ## Import: Post Field Collection
 
-After field collection you need to submit your forms back into Ona once you have an active internet connection. After your forms are in Ona you can download them into your computer (need directions). 
+After field collection you need to submit your forms back into Ona once you have an active internet connection. 
+
+[[http://i.imgur.com/Mrwlkma.gif]]
+
+After your forms are in Ona you can download them into your computer (need directions). 
 
 Directions on how to import into JOSM, merge the OSM files. Then need instructions on JOSM.
