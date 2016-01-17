@@ -27,6 +27,8 @@ E.g. ```http://ona.io/tgertin``` Now enter your username and password
 
 On the main ODK Collect menu go to **Get Blank Form** to download your completed forms from the OMK Form Server.
 
+[[ http://i.imgur.com/hAvLTYD.gif | height = 600px]]
+
 ## Workflow
 
 -whatever type of feature you want to edit, you need to first select the appropriate form or else the wrong tags will show up.
