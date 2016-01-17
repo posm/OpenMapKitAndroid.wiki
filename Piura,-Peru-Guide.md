@@ -27,7 +27,7 @@ E.g. ```http://ona.io/tgertin``` Now enter your username and password
 
 On the main ODK Collect menu go to **Get Blank Form** to download your completed forms from the OMK Form Server.
 
-[[ http://i.imgur.com/hAvLTYD.gif | height = 600px]]
+[[ http://i.imgur.com/dnxRG5b.gif | height = 600px]]
 
 ## Workflow
 
