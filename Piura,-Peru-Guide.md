@@ -29,7 +29,7 @@ On the main ODK Collect menu go to **Get Blank Form** to download your completed
 
 [[ http://i.imgur.com/dnxRG5b.gif | height = 600px]]
 
-## Workflow
+## Field Collection Workflow
 
 1. On the main ODK Collect menu go to **Fill Blank Form** and select the type of form to use depending on the type of feature you want to collect or modify (building, road, or point of interest).
 
@@ -47,7 +47,7 @@ Repeat this process for each object you collect of modify in the field.
 
 - You will not see the OSM data unless you are zoomed in far enough.
 
-## Import
+## Import: Post Field Collection
 
 After field collection you need to submit your forms back into Ona once you have an active internet connection. After your forms are in Ona you can download them into your computer (need directions). 
 
