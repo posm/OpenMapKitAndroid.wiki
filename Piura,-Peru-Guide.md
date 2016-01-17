@@ -31,11 +31,7 @@ On the main ODK Collect menu go to **Get Blank Form** to download your completed
 
 ## Workflow
 
--whatever type of feature you want to edit, you need to first select the appropriate form or else the wrong tags will show up.
-
--You will not see the OSM data unless you are zoomed in enough
-
-1. Select the type of form to use depending on the type of feature you want to collect of modify (building, road, or Point of Interest)
+1. Select the type of form to use depending on the type of feature you want to collect of modify (building, road, or point of interest)
 
 2. Fill out form, see example
 
@@ -43,6 +39,14 @@ On the main ODK Collect menu go to **Get Blank Form** to download your completed
 
 Repeat the process for each object you collect of modify in the field
 
-After collection process: You need to submit your forms back into Ona, you can wait until you have an internet connection to do this. After your forms are in Ona you can download them into your computer (need directions). 
+### Tips
+
+- Whatever type of feature you want to edit, you need to first select the appropriate form or else the wrong tags will show up.
+
+- You will not see the OSM data unless you are zoomed in far enough.
+
+## Import
+
+After field collection you need to submit your forms back into Ona once you have an active internet connection. After your forms are in Ona you can download them into your computer (need directions). 
 
 Directions on how to import into JOSM, merge the OSM files. Then need instructions on JOSM.
