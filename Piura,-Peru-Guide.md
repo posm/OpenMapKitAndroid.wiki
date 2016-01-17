@@ -22,7 +22,7 @@
 
 ![gettingstarted](https://cloud.githubusercontent.com/assets/7816685/6696648/4a1e8fde-ccc1-11e4-92a2-800ee7e41b65.gif)
 
-[[ https://cloud.githubusercontent.com/assets/506078/7143725/e08011e8-e295-11e4-8df4-53db84657b5c.png | height = 600px]]
+[[ http://i.imgur.com/8Zdv04H.gif | height = 600px]]
 
 Go to **settings**, then click on **Configure platform settings** and adjust the Server URL as per the below image
 
