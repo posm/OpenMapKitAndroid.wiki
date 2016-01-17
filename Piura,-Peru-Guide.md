@@ -18,7 +18,7 @@
 
 ### Configure Form Server in ODK Collect App
 
-[[ http://i.imgur.com/LMRFBgJ.gif | height = 600px]]
+![wow](http://i.imgur.com/LMRFBgJ.gif)
 
 ![gettingstarted](https://cloud.githubusercontent.com/assets/7816685/6696648/4a1e8fde-ccc1-11e4-92a2-800ee7e41b65.gif)
 
