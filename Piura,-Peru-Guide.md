@@ -31,13 +31,13 @@ On the main ODK Collect menu go to **Get Blank Form** to download your completed
 
 ## Workflow
 
-1. On the main ODK Collect menu go to **Fill Blank Form** Select the type of form to use depending on the type of feature you want to collect or modify (building, road, or point of interest).
+1. On the main ODK Collect menu go to **Fill Blank Form** and select the type of form to use depending on the type of feature you want to collect or modify (building, road, or point of interest).
 
-2. Fill out the form (see examples). You continue filling out the form by swiping to the right (swiping forward). Part
+2. Fill out the form (see examples). You continue filling out the form by swiping to the right (swiping forward). Part of this process is launching OpenMapKit from the form. In OpenMapKit you will either click on an existing feature or drop a new pin. You will then be able to edit any of the tags for the feature type. 
 
-3. Save form. 
+3. When you are done with the tagging in OpenMapKit you will confirm and save the tag edits to ODK Collect and it will take you back to finalizing and saving the form in ODK Collect. 
 
-Repeat the process for each object you collect of modify in the field
+Repeat this process for each object you collect of modify in the field.
 
 [[http://i.imgur.com/ifirsGa.gif]]
 
