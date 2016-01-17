@@ -18,6 +18,8 @@
 
 ### Configure Form Server in ODK Collect App
 
+[[ http://i.imgur.com/LMRFBgJ.gif | height = 600px]]
+
 [[ https://cloud.githubusercontent.com/assets/506078/7143725/e08011e8-e295-11e4-8df4-53db84657b5c.png | height = 600px]]
 
 Go to **settings**, then click on **Configure platform settings** and adjust the Server URL as per the below image
