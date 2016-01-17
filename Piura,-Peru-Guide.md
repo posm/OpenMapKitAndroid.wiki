@@ -49,7 +49,7 @@ Repeat this process for each object you collect of modify in the field.
 
 #### Collecting a point of interest example (water tower)
 
-[[http://i.imgur.com/UkfRb1J.gif]]
+[[http://i.imgur.com/NMDb6GY.gif]]
 
 ### Tips
 
