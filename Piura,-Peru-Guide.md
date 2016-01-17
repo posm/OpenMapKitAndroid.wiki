@@ -18,18 +18,12 @@
 
 ### Configure Form Server in ODK Collect App
 
-[[ http://i.imgur.com/vCRFA38.gif | height = 600px]]
-
-Go to **settings**, then click on **Configure platform settings** and adjust the Server URL as per the below image
-
-[[ https://cloud.githubusercontent.com/assets/506078/7143730/e0955940-e295-11e4-8152-f5128f0374f1.png  | height = 600px]]
-
-Enter the name of your Ona account after ```http://ona.io/```
-E.g. ```http://ona.io/robertbanick```
-
-[[ https://cloud.githubusercontent.com/assets/506078/7143729/e08654d6-e295-11e4-9bca-abbb9f074a80.png | height = 600px]]
+Go to **settings**, then click on **Configure platform settings** and adjust the URL. For the URL, enter the name of your Ona account after ```http://ona.io/```
+E.g. ```http://ona.io/tgertin```
 
 Now enter your username and password
+
+[[ http://i.imgur.com/vCRFA38.gif | height = 600px]]
 
 ### Download forms from Ona
 
