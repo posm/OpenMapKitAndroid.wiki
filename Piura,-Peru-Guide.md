@@ -43,6 +43,14 @@ Repeat this process for each object you collect of modify in the field.
 
 [[http://i.imgur.com/ifirsGa.gif]]
 
+#### Collecting a highway example
+
+[[http://i.imgur.com/UkfRb1J.gif]]
+
+#### Collecting a point of interest example (water tower)
+
+[[http://i.imgur.com/UkfRb1J.gif]]
+
 ### Tips
 
 - Whatever type of feature you want to edit, you need to first select the appropriate form or else the wrong tags will show up.
