@@ -39,6 +39,8 @@ On the main ODK Collect menu go to **Get Blank Form** to download your completed
 
 Repeat this process for each object you collect of modify in the field.
 
+#### Collecting a building example
+
 [[http://i.imgur.com/ifirsGa.gif]]
 
 ### Tips
