@@ -31,13 +31,15 @@ On the main ODK Collect menu go to **Get Blank Form** to download your completed
 
 ## Workflow
 
-1. Select the type of form to use depending on the type of feature you want to collect of modify (building, road, or point of interest)
+1. On the main ODK Collect menu go to **Fill Blank Form** Select the type of form to use depending on the type of feature you want to collect or modify (building, road, or point of interest).
 
-2. Fill out form, see example
+2. Fill out the form (see examples). You continue filling out the form by swiping to the right (swiping forward). Part
 
 3. Save form. 
 
 Repeat the process for each object you collect of modify in the field
+
+[[http://i.imgur.com/ifirsGa.gif]]
 
 ### Tips
 
