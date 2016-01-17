@@ -63,6 +63,6 @@ After field collection you need to submit your forms back into Ona once you have
 
 [[http://i.imgur.com/Mrwlkma.gif]]
 
-After your forms are in Ona you can download them into your computer (need directions). 
+After your forms are in Ona you can download them onto your computer (need directions). 
 
 Directions on how to import into JOSM, merge the OSM files. Then need instructions on JOSM.
