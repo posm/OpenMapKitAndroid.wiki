@@ -53,7 +53,7 @@ Repeat this process for each object you collect or modify in the field.
 
 ### Tips
 
-- Whatever type of feature you want to edit, you need to first select the appropriate form or else the wrong tags will show up.
+- You need to first select the appropriate form for the type of feature you want to edit, or else the wrong tags will show up.
 
 - You will not see the OSM data unless you are zoomed in far enough.
 
