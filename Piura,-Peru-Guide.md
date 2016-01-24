@@ -6,7 +6,7 @@
 
 ## Setup
 
--Copy OpenStreetMap Piura .osm file onto phone, inside of the openmapkit > osm folder. If you would like to learn how the osm file was created, click [here](https://github.com/americanredcross/openmapkitandroid/wiki/OSM%20Data%20from%20the%20Overpass%20API). To see the Overpass query used, click [here](https://gist.github.com/d3netxer/9873d33c28ec10739384).
+-Copy the OpenStreetMap Piura .osm file onto your phone. Inside of the openmapkit > osm folder. If you would like to learn how the osm file was created, click [here](https://github.com/americanredcross/openmapkitandroid/wiki/OSM%20Data%20from%20the%20Overpass%20API). To see the Overpass query used, click [here](https://gist.github.com/d3netxer/9873d33c28ec10739384).
 
 <img width="498" alt="screen shot 2016-01-06 at 2 59 44 pm" src="https://cloud.githubusercontent.com/assets/2665840/12153118/2aa392c8-b486-11e5-8a06-4d788b01ffcb.png">
 
