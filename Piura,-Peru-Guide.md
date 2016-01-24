@@ -37,7 +37,7 @@ On the main ODK Collect menu go to **Get Blank Form** to download your completed
 
 3. When you are done with the tagging in OpenMapKit you will confirm and save the tag edits to ODK Collect and it will take you back to finalizing and saving the form in ODK Collect. 
 
-Repeat this process for each object you collect of modify in the field.
+Repeat this process for each object you collect or modify in the field.
 
 #### Collecting a building example
 
