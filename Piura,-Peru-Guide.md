@@ -63,6 +63,6 @@ After field collection you need to submit your forms back into Ona once you have
 
 [[http://i.imgur.com/Mrwlkma.gif]]
 
-After your forms are in Ona you can download them onto your computer. Log into ona.io, for each type of form download a Zip folder of media attachments. 
+After your forms are in Ona you can download them onto your computer. Log into ona.io, and for each type of form download a Zip folder of media attachments. 
 
 Open the JOSM OpenStreetMap Editor. Open the multiple OSM files (File > Open). Merge the OSM files (In the Layers window, select all of the OSM files, right-click and select merge). Now you can evaluate the features you collected from the field with the existing OpenStreetMap data and upload the new data into OpenStreetMap!
