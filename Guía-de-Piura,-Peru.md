@@ -1,3 +1,5 @@
+OpenMapKit es una aplicación móvil para Android para la edición de atributos y características en OpenStreetMap. Está diseñado para trabajar en conjunto con OpenDataKit.
+
 ## Pre-Workshop
 
 -Install the [latest release](https://github.com/AmericanRedCross/OpenMapKitAndroid/releases) of **[ODK Collect](https://play.google.com/store/apps/details?id=org.odk.collect.android) and [OpenMapKit](https://play.google.com/store/apps/details?id=org.redcross.openmapkit)** on your mobile device.
