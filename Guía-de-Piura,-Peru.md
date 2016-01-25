@@ -20,7 +20,7 @@ OpenMapKit es una aplicación móvil para Android que se usa para recolectar car
 
 ### Configure Form Server (Servidor de Formularios) en ODK Collect App
 
-Vaya a **Ajustes**, y clic a **xxx** y ajuste la URL. Para la URL, use el nombre de su cuenta de Ona, luego de ```http://ona.io/```
+Vaya a **Cambiar la configuración**, y clic a **Configurar Ajustes de Plataforma** y ajuste la URL. Para la URL, use el nombre de su cuenta de Ona, luego de ```http://ona.io/```
 por ejemplo ```http://ona.io/tgertin``` puede registrar su nombre de usuario y clave.
 
 [[ http://i.imgur.com/vCRFA38.gif | height = 600px]]
