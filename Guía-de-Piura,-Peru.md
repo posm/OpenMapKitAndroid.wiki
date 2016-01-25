@@ -14,9 +14,9 @@ OpenMapKit es una aplicación móvil para Android para la edición de atributos 
 
 -Copie los imágenes de satélite y los azulejos de OSM en tu dispositivo móvil como mapas base, dentro del fichero de openmapkit > mbtiles. Sí quieres aprender como crear tu azulejos propios click [aquí](https://github.com/AmericanRedCross/OpenMapKitAndroid/wiki/Creating-Your-Own-MBTiles-Basemap-File). Para ver el cuadro delimitador usaba para Piura, click [aquí](https://gist.github.com/d3netxer/6d89c8db6e597a040ac4).
 
--Your [Ona](ona.io) credentials will be distributed to you. The forms have already been created and uploaded to the Ona accounts. If you would like to learn how to create your own forms, click [here](https://github.com/AmericanRedCross/OpenMapKitAndroid/wiki/OpenDataKit-Forms-for-OpenMapKit). You can view the XLSforms that were created for [buildings](https://docs.google.com/spreadsheets/d/11H4-mGYTS61GLjSbVoTbmhoI5DjlF5fcBwNwQcvd2Go/edit?usp=sharing), [highways](https://docs.google.com/spreadsheets/d/1mHolHKp4Ws3fdmiLwh7yHAnv6Kz9WCjzXhfG24TVTOQ/edit?usp=sharing), and [points of interest](https://docs.google.com/spreadsheets/d/1HtKh5WxrTOyzMEdz5ss4iBfFtyug95IT5GgTL06hwAs/edit?usp=sharing).
+-Su credenciales de [Ona](ona.io)será enviada a ti. Las formas ya se han creado y subido a las cuentas de Ona. Sí quieres aprender como crear tus formas propios, click [aquí](https://github.com/AmericanRedCross/OpenMapKitAndroid/wiki/OpenDataKit-Forms-for-OpenMapKit). Puedes ver las formas de XLSforms que se crearon para [edificios](https://docs.google.com/spreadsheets/d/11H4-mGYTS61GLjSbVoTbmhoI5DjlF5fcBwNwQcvd2Go/edit?usp=sharing), [carreteras](https://docs.google.com/spreadsheets/d/1mHolHKp4Ws3fdmiLwh7yHAnv6Kz9WCjzXhfG24TVTOQ/edit?usp=sharing), and [puntos de interés](https://docs.google.com/spreadsheets/d/1HtKh5WxrTOyzMEdz5ss4iBfFtyug95IT5GgTL06hwAs/edit?usp=sharing).
 
--On your Android Mobile device open OpenDataKit Collector, put in your Ona credentials and download the forms from Ona:
+-Abre OpenDataKit Collector en tu dispositivo móvil y ponga tus credenciales de Ona y descarga las formas de OnaÑ
 
 ### Configure Form Server in ODK Collect App
 
