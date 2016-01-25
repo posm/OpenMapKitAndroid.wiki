@@ -6,15 +6,13 @@ OpenMapKit es una aplicación móvil para Android para la edición de atributos 
 
 -Sí tienes un cable USB para conectar tu dispositivo móvil de Android, por favor, traen. Nos gustaría transferir algunos  imágenes de satélite a tu dispositivo. Algo como [Android File Transfer](https://www.android.com/filetransfer/) puede ayudarte copiar datos a tu dispositivo móvil.
 
-## Setup
+## Configuración
 
 -Copie el .osm fichero de OpenStreetMap Piura en tu dispositivo móvil dentro de la carpeta de openmapkit > osm. Sí quieres aprender como el fichero de osm estaba creado, click [aquí](https://github.com/americanredcross/openmapkitandroid/wiki/OSM%20Data%20from%20the%20Overpass%20API). Para ver la consulta se utilizaba, click [aquí](https://gist.github.com/d3netxer/9873d33c28ec10739384).
 
 <img width="498" alt="screen shot 2016-01-06 at 2 59 44 pm" src="https://cloud.githubusercontent.com/assets/2665840/12153118/2aa392c8-b486-11e5-8a06-4d788b01ffcb.png">
 
-
-
--Copy Satellite Imagery and OSM tiles to your phone as basemaps, inside of the openmapkit > mbtiles folder. If you would like to learn how to create your own tiles click [here](https://github.com/AmericanRedCross/OpenMapKitAndroid/wiki/Creating-Your-Own-MBTiles-Basemap-File). To see the bounding box used for Piura, click [here](https://gist.github.com/d3netxer/6d89c8db6e597a040ac4).
+-Copie los imágenes de satélite y los azulejos de OSM en tu dispositivo móvil como mapas base, dentro del fichero de openmapkit > mbtiles. Sí quieres aprender como crear tu azulejos propios click [aquí](https://github.com/AmericanRedCross/OpenMapKitAndroid/wiki/Creating-Your-Own-MBTiles-Basemap-File). Para ver el cuadro delimitador usaba para Piura, click [aquí](https://gist.github.com/d3netxer/6d89c8db6e597a040ac4).
 
 -Your [Ona](ona.io) credentials will be distributed to you. The forms have already been created and uploaded to the Ona accounts. If you would like to learn how to create your own forms, click [here](https://github.com/AmericanRedCross/OpenMapKitAndroid/wiki/OpenDataKit-Forms-for-OpenMapKit). You can view the XLSforms that were created for [buildings](https://docs.google.com/spreadsheets/d/11H4-mGYTS61GLjSbVoTbmhoI5DjlF5fcBwNwQcvd2Go/edit?usp=sharing), [highways](https://docs.google.com/spreadsheets/d/1mHolHKp4Ws3fdmiLwh7yHAnv6Kz9WCjzXhfG24TVTOQ/edit?usp=sharing), and [points of interest](https://docs.google.com/spreadsheets/d/1HtKh5WxrTOyzMEdz5ss4iBfFtyug95IT5GgTL06hwAs/edit?usp=sharing).
 
