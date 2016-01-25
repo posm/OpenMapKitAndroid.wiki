@@ -16,16 +16,16 @@ OpenMapKit es una aplicación móvil para Android para la edición de atributos 
 
 -Su credenciales de [Ona](ona.io)será enviada a ti. Las formas ya se han creado y subido a las cuentas de Ona. Sí quieres aprender como crear tus formas propios, click [aquí](https://github.com/AmericanRedCross/OpenMapKitAndroid/wiki/OpenDataKit-Forms-for-OpenMapKit). Puedes ver las formas de XLSforms que se crearon para [edificios](https://docs.google.com/spreadsheets/d/11H4-mGYTS61GLjSbVoTbmhoI5DjlF5fcBwNwQcvd2Go/edit?usp=sharing), [carreteras](https://docs.google.com/spreadsheets/d/1mHolHKp4Ws3fdmiLwh7yHAnv6Kz9WCjzXhfG24TVTOQ/edit?usp=sharing), and [puntos de interés](https://docs.google.com/spreadsheets/d/1HtKh5WxrTOyzMEdz5ss4iBfFtyug95IT5GgTL06hwAs/edit?usp=sharing).
 
--Abre OpenDataKit Collector en tu dispositivo móvil y ponga tus credenciales de Ona y descarga las formas de OnaÑ
+-Abre OpenDataKit Collector en tu dispositivo móvil y ponga tus credenciales de Ona y descarga las formas de Ona:
 
-### Configure Form Server in ODK Collect App
+### Configurar Servidor de Formas en ODK Collect App
 
-Go to **settings**, then click on **Configure platform settings** and adjust the URL. For the URL, enter the name of your Ona account after ```http://ona.io/```
-E.g. ```http://ona.io/tgertin``` Now enter your username and password
+Va a **parámetros**, y click en **vvv** y ajusta la URL. Para la URL, registre el nombre de tu cuenta de Ona despues de ```http://ona.io/```
+E.g. ```http://ona.io/tgertin``` ahora registre su usuario y su clave.
 
 [[ http://i.imgur.com/vCRFA38.gif | height = 600px]]
 
-### Download forms from Ona
+### Descarga Los Formas de Ona
 
 On the main ODK Collect menu go to **Get Blank Form** to download your completed forms from the OMK Form Server.
 
