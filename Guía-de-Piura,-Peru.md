@@ -31,9 +31,11 @@ En el menú principal de ODK Collect vaya a **xxx** para descargar tus formas co
 
 [[ http://i.imgur.com/dnxRG5b.gif | height = 600px]]
 
-## Field Collection Workflow
+##  Recojo de Campo Flujo de Trabajo
 
-1. On the main ODK Collect menu go to **Fill Blank Form** and select the type of form to use depending on the type of feature you want to collect or modify (building, road, or point of interest).
+1. En el menú principal va a **Fill Blank Form** y seleciona el tipo de forma para usar dependiendo en el tipo de topografía relacionada que quieres agrupar o modificar (edificios, carretera, o punto de interés).
+
+2. Rellene el formulario (ver ejemplos). Puedes continuar rellenando el formulario por deslizando el dedo a la derecha por la pantalla (deslizando adelante). Parte de este proceso es iniciando OpenMapKit de el forma. Tendrá que click encima de 
 
 2. Fill out the form (see examples). You continue filling out the form by swiping to the right (swiping forward). Part of this process is launching OpenMapKit from the form. In OpenMapKit you will either click on an existing feature or drop a new pin. You will then be able to edit any of the tags for the feature type. 
 
