@@ -27,7 +27,7 @@ por ejemplo ```http://ona.io/tgertin``` puede registrar su nombre de usuario y c
 
 ### Descarga Los Formularios desde Ona
 
-En el menú principal de ODK Collect vaya a **xxx** para descargar los formularios desde el servidor de OMK.
+En el menú principal de ODK Collect vaya a **Obtener Formulario en Blanco** para descargar los formularios desde el servidor de OMK.
 
 [[ http://i.imgur.com/dnxRG5b.gif | height = 600px]]
 
