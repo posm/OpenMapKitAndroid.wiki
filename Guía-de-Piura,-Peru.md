@@ -14,7 +14,7 @@ OpenMapKit es una aplicación móvil para Android para la edición de atributos 
 
 -Copie los imágenes de satélite y los azulejos de OSM en tu dispositivo móvil como mapas base, dentro del fichero de openmapkit > mbtiles. Sí quieres aprender como crear tu azulejos propios click [aquí](https://github.com/AmericanRedCross/OpenMapKitAndroid/wiki/Creating-Your-Own-MBTiles-Basemap-File). Para ver el cuadro delimitador usaba para Piura, click [aquí](https://gist.github.com/d3netxer/6d89c8db6e597a040ac4).
 
--Su credenciales de [Ona](ona.io)será enviada a ti. Las formas ya se han creado y subido a las cuentas de Ona. Sí quieres aprender como crear tus formas propios, click [aquí](https://github.com/AmericanRedCross/OpenMapKitAndroid/wiki/OpenDataKit-Forms-for-OpenMapKit). Puedes ver las formas de XLSforms que se crearon para [edificios](https://docs.google.com/spreadsheets/d/11H4-mGYTS61GLjSbVoTbmhoI5DjlF5fcBwNwQcvd2Go/edit?usp=sharing), [carreteras](https://docs.google.com/spreadsheets/d/1mHolHKp4Ws3fdmiLwh7yHAnv6Kz9WCjzXhfG24TVTOQ/edit?usp=sharing), and [puntos de interés](https://docs.google.com/spreadsheets/d/1HtKh5WxrTOyzMEdz5ss4iBfFtyug95IT5GgTL06hwAs/edit?usp=sharing).
+-Su credenciales de [Ona](ona.io) será enviada a ti. Las formas ya se han creado y subido a las cuentas de Ona. Sí quieres aprender como crear tus formas propios, click [aquí](https://github.com/AmericanRedCross/OpenMapKitAndroid/wiki/OpenDataKit-Forms-for-OpenMapKit). Puedes ver las formas de XLSforms que se crearon para [edificios](https://docs.google.com/spreadsheets/d/11H4-mGYTS61GLjSbVoTbmhoI5DjlF5fcBwNwQcvd2Go/edit?usp=sharing), [carreteras](https://docs.google.com/spreadsheets/d/1mHolHKp4Ws3fdmiLwh7yHAnv6Kz9WCjzXhfG24TVTOQ/edit?usp=sharing), and [puntos de interés](https://docs.google.com/spreadsheets/d/1HtKh5WxrTOyzMEdz5ss4iBfFtyug95IT5GgTL06hwAs/edit?usp=sharing).
 
 -Abre OpenDataKit Collector en tu dispositivo móvil y ponga tus credenciales de Ona y descarga las formas de Ona:
 
@@ -27,7 +27,7 @@ E.g. ```http://ona.io/tgertin``` ahora registre su usuario y su clave.
 
 ### Descarga Los Formas de Ona
 
-On the main ODK Collect menu go to **Get Blank Form** to download your completed forms from the OMK Form Server.
+En el menú principal de ODK Collect vaya a **xxx** para descargar tus formas completos del servidor de OMK.
 
 [[ http://i.imgur.com/dnxRG5b.gif | height = 600px]]
 
