@@ -23,13 +23,13 @@ OpenMapKit es una aplicación móvil para Android que se usa para recolectar car
 Vaya a **Cambiar la configuración**, y clic a **Configurar Ajustes de Plataforma** y ajuste la URL. Para la URL, use el nombre de su cuenta de Ona, luego de ```http://ona.io/```
 por ejemplo ```http://ona.io/tgertin``` puede registrar su nombre de usuario y clave.
 
-[[ http://i.imgur.com/vCRFA38.gif | height = 600px]]
+[[ http://i.imgur.com/llNA0vr.gif | height = 600px]]
 
 ### Descarga Los Formularios desde Ona
 
 En el menú principal de ODK Collect vaya a **Obtener Formulario en Blanco** para descargar los formularios desde el servidor de OMK.
 
-[[ http://i.imgur.com/dnxRG5b.gif | height = 600px]]
+[[ http://i.imgur.com/dgLxUax.gif | height = 600px]]
 
 ##  Flujo de los datos Recopilados en Campo
 
