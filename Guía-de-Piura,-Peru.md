@@ -63,7 +63,7 @@ Repita este proceso para cada objeto que usted recopile o modifique en el campo.
 
 Después de la recopilación de datos de campo usted necesita enviar sus formularios de regreso a Ona una vez tenga una conección de Internet activa.
 
-[[http://i.imgur.com/Mrwlkma.gif]]
+[[http://i.imgur.com/Wxfj7oI.gif]]
 
 Luego de que sus formularios estén en Ona y pueda descargarlos en su computador. Inicie sesión y para cada tipo de formulario, descarge una carpeta Zip para archivos adjuntos de medios. 
 
