@@ -43,7 +43,7 @@ Repita este proceso para cada objeto que usted recopile o modifique en el campo.
 
 #### Recopilar un ejemplo de Edificio
 
-[[http://i.imgur.com/ifirsGa.gif]]
+[[http://i.imgur.com/mtTWGL1.gif]]
 
 #### Recopilar un ejemplo de Carretera
 
@@ -51,7 +51,7 @@ Repita este proceso para cada objeto que usted recopile o modifique en el campo.
 
 #### Recopilar un ejemplo de Punto de Interés (Torre de Agua)
 
-[[http://i.imgur.com/NMDb6GY.gif]]
+[[http://i.imgur.com/s0iw9R0.gif]]
 
 ### Tips
 
