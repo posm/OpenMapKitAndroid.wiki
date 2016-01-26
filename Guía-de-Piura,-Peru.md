@@ -29,7 +29,7 @@ por ejemplo ```http://ona.io/tgertin``` puede registrar su nombre de usuario y c
 
 En el menú principal de ODK Collect vaya a **Obtener Formulario en Blanco** para descargar los formularios desde el servidor de OMK.
 
-[[ http://i.imgur.com/dgLxUax.gif | height = 600px]]
+[[ http://i.imgur.com/TsrkFIm.gif | height = 600px]]
 
 ##  Flujo de los datos Recopilados en Campo
 
