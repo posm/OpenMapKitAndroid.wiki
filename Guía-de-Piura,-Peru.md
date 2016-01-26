@@ -47,7 +47,7 @@ Repita este proceso para cada objeto que usted recopile o modifique en el campo.
 
 #### Recopilar un ejemplo de Carretera
 
-[[http://i.imgur.com/UkfRb1J.gif]]
+[[http://i.imgur.com/9lULj1M.gif]]
 
 #### Recopilar un ejemplo de Punto de Interés (Torre de Agua)
 
