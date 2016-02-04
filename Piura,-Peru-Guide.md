@@ -2,17 +2,21 @@ OpenMapKit is a mobile application on Android that is used to collect features a
 
 ###This guide will cover:
 
-1. 
+1. The applications needed to run OpenMapKit
+2. How to set up for your project by loading the necessary base maps and forms
+3. How to configure OpenDataKit Collect
+4. The field collection workflow and examples
+5. How to submit your completed forms to Ona and import your data onto OpenStreetMap
 
 ## Pre-Workshop
 
 -Install the [latest release](https://github.com/AmericanRedCross/OpenMapKitAndroid/releases) of **[ODK Collect](https://play.google.com/store/apps/details?id=org.odk.collect.android) and [OpenMapKit](https://play.google.com/store/apps/details?id=org.redcross.openmapkit)** on your mobile device.
 
--If you have a USB cord to connect your Android mobile device to a computer please bring it. We would like to transfer some imagery files to your device. Something like [Android File Transfer](https://www.android.com/filetransfer/) can help you copy files onto your mobile device.
+-If you have a USB cord to connect your Android mobile device to a computer please bring it. It can be used to transfer satellite imagery files to your device to use a a basemap. Something like [Android File Transfer](https://www.android.com/filetransfer/) can help you copy files onto your mobile device.
 
-## Setup
+## Setup for Piura Workshop
 
--Copy the OpenStreetMap Piura .osm file onto your phone inside of the openmapkit > osm folder. If you would like to learn how the osm file was created, click [here](https://github.com/americanredcross/openmapkitandroid/wiki/OSM%20Data%20from%20the%20Overpass%20API). To see the Overpass query used, click [here](https://gist.github.com/d3netxer/9873d33c28ec10739384).
+-An OSM file is a type of XML file that stores OpenStreetMap data. You want an OSM file in your mobile device that is up to date so you can see the newest information as you collect additional information from the field and modify existing data. Copy the OpenStreetMap Piura .osm file onto your phone inside of the openmapkit > osm folder. The openmapkit folder exists because you installed the OpenMapKit application. If you would like to learn how the osm file was created, click [here](https://github.com/americanredcross/openmapkitandroid/wiki/OSM%20Data%20from%20the%20Overpass%20API). To see the Overpass query used, click [here](https://gist.github.com/d3netxer/9873d33c28ec10739384).
 
 <img width="498" alt="screen shot 2016-01-06 at 2 59 44 pm" src="https://cloud.githubusercontent.com/assets/2665840/12153118/2aa392c8-b486-11e5-8a06-4d788b01ffcb.png">
 
