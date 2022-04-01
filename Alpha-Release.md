@@ -6,7 +6,7 @@ You can browse to this wiki on your phone and download these APKs directly. Simp
 
 Since ODK Collect has been modified to work with OpenMapKit, you will need to install the following upadated APK of ODK Collect:
 
-http://openmapkit.org/downloads/ODKCollect/ODKCollectOSM_v0.3.apk
+[http://openmapkit.org/downloads/ODKCollect/ODKCollectOSM_v0.3.apk](https://bit.ly/3DwuguC)
 
 We have an example _XForm_ that we have been developing against:
 
@@ -18,7 +18,7 @@ Put this file in `odk/forms/` using _Windows Explorer_ or Mac's _Android File Tr
 
 You can download the current build of OpenMapKit here:
 
-http://openmapkit.org/downloads/OpenMapKit/OpenMapKit_v0.9.apk
+[http://openmapkit.org/downloads/OpenMapKit/OpenMapKit_v0.9.apk](https://bit.ly/3DwuguC)
 
 ### MBTiles
 
